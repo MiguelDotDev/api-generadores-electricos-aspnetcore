@@ -1,0 +1,6 @@
+@APIGeneradoresLiverpool_HostAddress = http://localhost:5120
+
+GET {{APIGeneradoresLiverpool_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
